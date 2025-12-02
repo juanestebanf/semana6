@@ -15,14 +15,8 @@ class DetailsScreen extends StatelessWidget {
           mainAxisAlignment: MainAxisAlignment.center,
           children: [
             Icon(Icons.inbox_outlined, size: 80, color: Colors.deepOrange,),
-
-            SizedBox(height: 20,),
-
-            ElevatedButton.icon(onPressed: (){
-              Navigator.pop(context);
-            }, label: Text('Regresar'), 
-            icon: Icon(Icons.arrow_back),
-            ),
+            SizedBox(height: 30,),
+            Text('Detalles de la aplicacion', style: TextStyle(fontSize: 24),),
           ],
         ),
       ),

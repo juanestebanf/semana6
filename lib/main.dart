@@ -23,8 +23,9 @@ class MyApp extends StatelessWidget {
           elevation: 4,
         ),
       ),
-      initialRoute: 'AppRoutes.home',
-      routes: AppRoutes.getRoutes(),
+      //initialRoute: 'AppRoutes.home',
+      //routes: AppRoutes.getRoutes(),
+      routerConfig: appRoute,
     );  
   }
 }

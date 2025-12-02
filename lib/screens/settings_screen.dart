@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
-import 'form_screen.dart'; // Asegúrate de tener el archivo correcto
+import 'form_screen.dart';
+import 'package:go_router/go_router.dart';
 
 class SettingsScreen extends StatefulWidget {
   const SettingsScreen({Key? key}) : super(key: key);
@@ -52,7 +53,8 @@ class _SettingsScreenState extends State<SettingsScreen> {
 
             ElevatedButton.icon(
               onPressed: () {
-                Navigator.pop(context);
+                //Navigator.pop(context);
+                context.pop();
               },
               icon: const Icon(Icons.arrow_back),
               label: const Text('Regresar'),

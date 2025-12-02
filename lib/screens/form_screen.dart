@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:go_router/go_router.dart';
 
 class FormScreen extends StatefulWidget {
   const FormScreen({Key? key}) : super(key: key);
@@ -40,9 +41,9 @@ class _FormScreenState extends State<FormScreen> {
           // --- ARREGLO PRINCIPAL ---
           ElevatedButton.icon(
             onPressed: () {
-              Navigator.pop(context, _controller.text);
+              //Navigator.pop(context, _controller.text);
+              context.pop(_controller.text);
             },
-            icon: const Icon(Icons.send),
             label: const Text('Enviar'),
           ),
         ],
